@@ -1,0 +1,14 @@
+# Compilados Java
+*.class
+out/
+bin/
+
+# Arquivos de IDE
+*.iml
+.idea/
+.vscode/
+.settings/
+
+# Sistema
+Thumbs.db
+.DS_Store

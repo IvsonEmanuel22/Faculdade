@@ -1,61 +1,45 @@
-# 📚 Exercícios e Projetos - ADS
+# 📚 Exercícios da Graduação — ADS
 
-Repositório criado para reunir exercícios, atividades e projetos desenvolvidos durante a graduação em **Análise e Desenvolvimento de Sistemas**.
+Coleção de exercícios e atividades desenvolvidos durante a graduação em **Análise e Desenvolvimento de Sistemas (UNINASSAU)**, organizada por disciplina.
 
-Os conteúdos foram desenvolvidos principalmente durante as disciplinas de **Programação Orientada a Objetos (POO), Desenvolvimento Web e Flutter**, registrando parte da minha evolução acadêmica e prática em programação.
+## 🗂️ Conteúdo
 
-## 📂 Conteúdos
+| Disciplina | Pasta | O que tem | Tecnologias |
+|---|---|---|---|
+| Programação Orientada a Objetos | [`POO/`](POO/) | Classes, objetos, herança, listas encadeadas | Java |
+| Desenvolvimento Web | [`Aula DevWeb/`](<Aula DevWeb/>) | Páginas, interatividade no DOM e um mini site institucional | HTML, CSS, JavaScript |
+| Flutter | [`Flutter-Aula/`](Flutter-Aula/) | Exemplos de permissões de câmera e sensores | Dart, Flutter |
 
-### ☕ Programação Orientada a Objetos (POO)
+### ☕ POO — exemplos principais
 
-Exercícios desenvolvidos durante as aulas de Programação Orientada a Objetos, utilizando Java.
+- **[Exercicios-POO](POO/Exercicios-POO/)**: modelagem de objetos do dia a dia (cachorro, moto, celular, notebook, cadeira), com métodos e atributos.
+- **[Heranca-Java](POO/Heranca-Java/)**: hierarquia `Animal → Cachorro / Ave`, com `super` e construtores.
+- **[Lista-Encadeada](POO/Lista-Encadeada/)**: nó genérico (`No<T>`) usado para estruturas como pilha e fila (LIFO e FIFO).
 
-Os exercícios abordam principalmente:
+### 🌐 Desenvolvimento Web — exemplos principais
 
-- Herança
-- Uso de `this`
-- Classes
-- Atributos e métodos
+- **Aula6**: contador com botões `+` e `-` manipulando o DOM.
+- **Aula7**: lista de tarefas salva no `localStorage`, para os itens continuarem depois de recarregar a página.
+- **aula5**: caixa eletrônico simples (depositar, consultar, sacar) com laço de repetição.
+- **Unes-Universidade**: site institucional de três páginas (início, quem somos, contato).
 
-**Tecnologia:** Java
+## ▶️ Como executar
 
-### 🌐 Desenvolvimento Web
+**Java** (JDK 17 ou superior), a partir da raiz do projeto:
 
-Exercícios e atividades desenvolvidos durante as aulas de Desenvolvimento Web.
+```powershell
+javac -encoding UTF-8 -d out POO/Heranca-Java/Main.java
+java -cp out Main
+```
 
-**Tecnologias utilizadas:**
+**Web:** basta abrir os arquivos `.html` no navegador. Não precisa instalar nada.
 
-- HTML
-- CSS
-- JavaScript
-
-### 📱 Flutter
-
-Exercícios e atividades desenvolvidos durante as aulas de Flutter, com foco na criação de interfaces e aplicações.
-
-**Tecnologias utilizadas:**
-
-- Dart
-- Flutter
-
-## 🎯 Objetivo
-
-Este repositório reúne parte dos exercícios e atividades realizados durante a graduação, servindo como registro do aprendizado e da evolução no desenvolvimento de software.
-
-Os conteúdos representam diferentes etapas da formação acadêmica, envolvendo programação, desenvolvimento Web e criação de aplicações com Flutter.
+**Flutter:** requer o SDK do Flutter. Dentro da pasta `Flutter-Aula/`, rode `flutter pub get` e depois `flutter run`.
 
 ## 🎓 Formação
 
-**Análise e Desenvolvimento de Sistemas**  
-UNINASSAU
-
-**4º período**
+**Análise e Desenvolvimento de Sistemas** — UNINASSAU · *concluído, diploma em andamento*
 
 ## 👨‍💻 Autor
 
-**Ivson Emanuel**
-
-Estudante de Análise e Desenvolvimento de Sistemas.
-
-- LinkedIn: [Ivson Emanuel](https://www.linkedin.com/in/ivson-emanuel-b3157a409/)
-- GitHub: [IvsonEmanuel22](https://github.com/IvsonEmanuel22)
+**Ivson Emanuel** · [LinkedIn](https://www.linkedin.com/in/ivson-emanuel-b3157a409/) · [GitHub](https://github.com/IvsonEmanuel22)

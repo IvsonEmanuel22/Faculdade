@@ -1,8 +1,5 @@
-// Exercicio Casa POO
-//Incluir codigo no github e enviar no grupo da disciplina
-// Aluno: Ivson Emanuel Turma: A
-// 1. Implementar Raça 
-// 2. Implementar ação de Voar e Andar
+// Exercício de casa de POO: herança entre classes.
+// Requisitos: 1) implementar a raça do cachorro; 2) implementar as ações de voar e andar.
 
 
 // Classe pai
